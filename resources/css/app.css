@@ -1,0 +1,13 @@
+@import 'bootstrap';
+
+.custom-sticky{
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+.custom-bottom-block{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
